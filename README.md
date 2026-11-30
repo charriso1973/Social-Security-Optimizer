@@ -85,3 +85,11 @@ npm run build
 ```
 
 The compiled assets will be placed in the `dist/` directory, ready for zero-configuration static deployment (GitHub Pages, Vercel, Netlify, Cloudflare Pages, etc.).
+
+### Cloud Hosting & AI Studio Sync
+
+This app stays **cloud-hosted** (used for live Financial Advisor client presentations). The update workflow is:
+
+1. Develop and test edits locally in Antigravity.
+2. Commit and push changes to GitHub (`origin main`).
+3. Pull from GitHub inside Google AI Studio to update the cloud-hosted deployment.

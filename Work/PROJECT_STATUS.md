@@ -26,7 +26,7 @@ Originally developed as a personal analysis tool and later integrated into the c
 | **Input Guardrails** | ✅ Complete | Domain boundary limits (COLA, Return, Life Expectancy, PIA) enforced across constants, engine, and UI. |
 | **81-Pair Strategy Heatmap** | ✅ Complete | Interactive 9x9 claiming matrix with calibrated Red-Amber-Green ramp, luminance contrast, optimal badge, and one-click strategy selection. |
 | **Advisor Multi-Client Ergonomics** | ✅ Complete | Client naming, advisor preset scenarios (Balanced, Asymmetric, Longevity Gap), and one-click reset. |
-| **Google AI Studio Deployment** | 📋 Scheduled | Build validation, asset bundling, and deployment instructions. |
+| **Google AI Studio Deployment** | ✅ Cloud-Hosted | Actively used by Financial Advisor for client presentations. Workflow: edit in Antigravity -> push to GitHub -> pull from GitHub in AI Studio. |
 
 ---
 
